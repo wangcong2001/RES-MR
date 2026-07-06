@@ -117,7 +117,6 @@ If you find this work useful for your research, please cite our paper:
   month     = {July 20-24},
   address   = {Melbourne, VIC, Australia},
   publisher = {ACM},
-  address   = {New York, NY, USA},
   pages     = {12},
   doi       = {10.1145/3805712.3809604}
 }
