@@ -102,4 +102,25 @@ pip install -r requirements.txt
     bash infer_vllm.sh
     ```
 --- 
+
+
+## 📄 Citation
+
+If you find this work useful for your research, please cite our paper:
+
+```bibtex
+@inproceedings{wang2026resmr,
+  author    = {Wang, Cong and Li, Jin and Wang, Shoujin and Li, Yishuo and Gu, Huilin and Lu, Wenpeng},
+  title     = {{RES-MR}: {Risk-Aware Reasoning for Explainable and Safe Medication Recommendation}},
+  booktitle = {Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '26)},
+  year      = {2026},
+  month     = {July 20-24},
+  address   = {Melbourne, VIC, Australia},
+  publisher = {ACM},
+  address   = {New York, NY, USA},
+  pages     = {12},
+  doi       = {10.1145/3805712.3809604}
+}
+```
+---
 ## Acknowledgement
